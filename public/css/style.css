@@ -1,0 +1,101 @@
+:root {
+    --primary-navy: #1e293b;
+    --accent-gold: #d97706;
+    --accent-gold-hover: #b45309;
+    --bg-light: #f1f5f9;
+    --card-border: #e2e8f0;
+}
+
+body {
+    background-color: var(--bg-light);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1e293b;
+}
+
+/* Sidebar Navigasi */
+.sidebar {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+    color: #fff;
+}
+
+.sidebar .brand-box {
+    padding: 1.25rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.sidebar .nav-link {
+    color: #cbd5e1;
+    padding: 0.72rem 1.15rem;
+    border-radius: 8px;
+    margin-bottom: 0.25rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: var(--accent-gold);
+    color: #ffffff;
+}
+
+/* Kartu POS Produk */
+.product-card {
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    background: #ffffff;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(15, 23, 42, 0.08);
+    border-color: var(--accent-gold);
+}
+
+.cart-panel {
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid var(--card-border);
+    position: sticky;
+    top: 1rem;
+}
+
+/* Struk Thermal 80mm */
+.receipt-wrapper {
+    max-width: 340px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+    border: 1px dashed #94a3b8;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 13px;
+}
+
+/* Aturan Cetak Struk / Laporan */
+@media print {
+    .no-print,
+    .sidebar,
+    .navbar {
+        display: none !important;
+    }
+
+    body {
+        background: #ffffff !important;
+        margin: 0;
+        padding: 0;
+    }
+
+    .main-content {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .receipt-wrapper {
+        border: none;
+        max-width: 100%;
+        padding: 0;
+    }
+}
