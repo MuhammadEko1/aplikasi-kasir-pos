@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Kasir POS - Toko Mas Fuad')
+@section('title', 'Kasir POS - Toko Nusantara')
 
 @section('content')
 <div class="row g-3">

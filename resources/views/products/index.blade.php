@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Data Produk - Toko Mas Fuad')
+@section('title', 'Data Produk - Toko Nusantara')
 
 @section('content')
 <div class="d-flex justify-content-between align-items-center mb-3">

@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Kategori Produk - Toko Mas Fuad')
+@section('title', 'Kategori Produk - Toko Nusantara')
 
 @section('content')
 <h4 class="fw-bold mb-3">Manajemen Kategori Produk</h4>

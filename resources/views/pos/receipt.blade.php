@@ -10,7 +10,7 @@
 
 <div class="receipt-wrapper shadow-sm">
     <div class="text-center mb-2">
-        <h6 class="fw-bold mb-0">TOKO MAS FUAD</h6>
+        <h6 class="fw-bold mb-0">TOKO NUSANTARA</h6>
         <small>Jl. Raya Pamulang No. 45, Tangerang Selatan</small><br>
         <small>Telp: 0812-3456-7890</small>
     </div>

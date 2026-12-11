@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Edit Produk - Toko Mas Fuad')
+@section('title', 'Edit Produk - Toko Nusantara')
 
 @section('content')
 <div class="mb-3">

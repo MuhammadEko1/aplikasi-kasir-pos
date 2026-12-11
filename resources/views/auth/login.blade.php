@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login - Aplikasi Kasir Toko Mas Fuad</title>
+    <title>Login - Aplikasi Kasir Toko Nusantara</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body class="bg-dark d-flex align-items-center justify-content-center" style="min-height: 100vh;">
     <div class="card shadow-lg border-0" style="width: 100%; max-width: 410px; border-radius: 14px;">
         <div class="card-body p-4 p-md-5">
             <div class="text-center mb-4">
-                <h4 class="fw-bold text-dark mb-1">TOKO MAS FUAD</h4>
+                <h4 class="fw-bold text-dark mb-1">TOKO NUSANTARA</h4>
                 <p class="text-muted small mb-0">Silakan login untuk mengakses sistem kasir</p>
             </div>
 

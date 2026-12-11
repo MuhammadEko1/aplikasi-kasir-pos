@@ -1,10 +1,10 @@
 @extends('layouts.app')
 
-@section('title', 'Laporan Penjualan - Toko Mas Fuad')
+@section('title', 'Laporan Penjualan - Toko Nusantara')
 
 @section('content')
 <div class="d-flex justify-content-between align-items-center mb-3">
-    <h4 class="fw-bold mb-0">Laporan Penjualan Toko Mas Fuad</h4>
+    <h4 class="fw-bold mb-0">Laporan Penjualan Toko Nusantara</h4>
     <button onclick="window.print()" class="btn btn-dark no-print">Cetak Laporan</button>
 </div>
 

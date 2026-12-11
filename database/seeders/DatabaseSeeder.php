@@ -18,7 +18,7 @@ class DatabaseSeeder extends Seeder
         $admin = User::create([
             'name' => 'Fuad Owner (Admin)',
             'username' => 'admin',
-            'email' => 'admin@tokomasfuad.com',
+            'email' => 'admin@tokonusantara.com',
             'password' => Hash::make('admin123'),
             'role' => 'admin',
         ]);
@@ -26,7 +26,7 @@ class DatabaseSeeder extends Seeder
         $kasir = User::create([
             'name' => 'Rina Kasir',
             'username' => 'kasir',
-            'email' => 'kasir@tokomasfuad.com',
+            'email' => 'kasir@tokonusantara.com',
             'password' => Hash::make('kasir123'),
             'role' => 'kasir',
         ]);
@@ -37,7 +37,7 @@ class DatabaseSeeder extends Seeder
         $catSnack   = Category::create(['nama_kategori' => 'Makanan Ringan', 'deskripsi' => 'Biskuit, keripik, dan roti']);
         $catRumah   = Category::create(['nama_kategori' => 'Kebutuhan Rumah', 'deskripsi' => 'Sabun, detergen, dan perlengkapan mandi']);
 
-        // 3. Produk Toko Mas Fuad
+        // 3. Produk Toko Nusantara
         $p1 = Product::create([
             'kode_produk' => 'BRG-001',
             'category_id' => $catSembako->id,

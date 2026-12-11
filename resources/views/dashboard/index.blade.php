@@ -1,11 +1,11 @@
 @extends('layouts.app')
 
-@section('title', 'Dashboard - Toko Mas Fuad')
+@section('title', 'Dashboard - Toko Nusantara')
 
 @section('content')
 <div class="d-flex justify-content-between align-items-center mb-4">
     <div>
-        <h4 class="fw-bold mb-0">Dashboard Toko Mas Fuad</h4>
+        <h4 class="fw-bold mb-0">Dashboard Toko Nusantara</h4>
         <small class="text-muted">Ringkasan operasional penjualan hari ini ({{ date('d M Y') }})</small>
     </div>
     <a href="{{ route('pos.index') }}" class="btn btn-warning fw-semibold">+ Transaksi Baru</a>
