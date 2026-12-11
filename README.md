@@ -13,7 +13,6 @@ Aplikasi Point of Sale (POS) berbasis web untuk mengelola data produk, stok bara
 1. Clone repositori ke komputer lokal:
    
    git clone https://github.com/MuhammadEko1/aplikasi-kasir-pos.git
-   cd toko-mas-fuad
    
 2. Install dependensi PHP menggunakan Composer:
    
